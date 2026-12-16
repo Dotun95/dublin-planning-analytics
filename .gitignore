@@ -1,0 +1,15 @@
+# Data files and generated data
+/data/*
+!/data/README.md
+*.csv
+# Python / Jupyter files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
