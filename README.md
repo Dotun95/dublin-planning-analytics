@@ -255,5 +255,3 @@ Place the authorised datasets in the data directory and execute the Jupyter note
 **Dotun Farombi**
 
 
-MSc Data Analytics  
-National College of Ireland
